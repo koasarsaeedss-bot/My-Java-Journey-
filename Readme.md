@@ -19,7 +19,7 @@
 
 This repo holds every Java program I've written while learning the language from scratch, following the [Java tutorial by Code with Harry](https://youtu.be/ntLJmHOJ0ME?si=sBwVwENjvtNdA0y_). Each concept gets its own file, so I can go back and revise anything quickly without digging through one giant messy file.
 
-I'm a second-year Computer Science student, and this is where I built my Java fundamentals before moving on to more advanced projects.
+I'm a  Computer Science student, and this is where I built my Java fundamentals during my first year before moving on to more advanced projects.
 
 <br/>
 
