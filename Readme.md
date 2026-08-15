@@ -5,7 +5,7 @@
 **A collection of Java programs written while learning Java from the ground up**
 
 [![Java](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)](https://www.java.com/)
-[![Status](https://img.shields.io/badge/Status-In%20Progress-blueviolet?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)](#)
 [![Course](https://img.shields.io/badge/Course-Code%20with%20Harry-red?style=flat-square&logo=youtube)](https://youtu.be/ntLJmHOJ0ME?si=sBwVwENjvtNdA0y_)
 
 </div>
@@ -16,7 +16,7 @@
 
 This repo holds every Java program I've written while learning the language from scratch, following the [Java tutorial by Code with Harry](https://youtu.be/ntLJmHOJ0ME?si=sBwVwENjvtNdA0y_). Each concept gets its own file, so I can go back and revise anything quickly without digging through one giant messy file.
 
-I'm a second-year Computer Science student, and this is where I'm building my Java fundamentals before moving on to more advanced projects.
+I'm a second-year Computer Science student, and this is where I built my Java fundamentals before moving on to more advanced projects.
 
 ---
 
@@ -57,7 +57,17 @@ I'm a second-year Computer Science student, and this is where I'm building my Ja
 | `20.exception.java` | Exceptions |
 | `21.tryncatch.java` | Try-catch blocks |
 
+---
 
+## 📈 Progress
+
+- [x] Basics (variables, loops, conditionals, methods)
+- [x] Object-Oriented Programming
+- [x] Exception Handling
+
+**Status: Completed ✅**
+
+---
 
 ## 🎓 Credit
 
